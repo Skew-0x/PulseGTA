@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
+  "version": "1.1.1",
   "format": "GTAX3",
   "algorithm": "XPRESS4K",
   "entries": 1299,
@@ -26,6 +26,20 @@
       "size": 1508591448,
       "sha256": "39750026a56219ac095ece64b840df99b931287d376895b6ba141899b053149a",
       "url": "https://github.com/Skew-0x/PulseGTA/releases/download/v1.0.0/pulse_gta.part003"
+    }
+  ],
+  "file_list": [
+    {
+      "path": "launcher/Launcher.exe",
+      "size": 2102784,
+      "sha256": "61e0033a15c79babc6c7e683aa5196a8ac71adab051f5ed80caa1a61f9c075bc",
+      "patch_url": "https://raw.githubusercontent.com/Skew-0x/PulseGTA/main/update/launcher/Launcher.exe",
+      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/contents/update/launcher/Launcher.exe?ref=main",
+      "patch_size": 2102784,
+      "patch_sha256": "61e0033a15c79babc6c7e683aa5196a8ac71adab051f5ed80caa1a61f9c075bc",
+      "gs": 0,
+      "ge": 0,
+      "fo": 0
     }
   ]
 }
