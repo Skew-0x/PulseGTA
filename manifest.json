@@ -1,5 +1,5 @@
 {
-  "version": "1.1.11",
+  "version": "1.1.12",
   "format": "GTAX3",
   "algorithm": "XPRESS4K",
   "entries": 1299,
@@ -8252,11 +8252,11 @@
     {
       "path": "mta/core.dll",
       "size": 3211776,
-      "sha256": "462189fa284e1f824aacac8848ed6ede912aa45332b6ea79f91a0968c939e37e",
-      "patch_url": "https://github.com/Skew-0x/PulseGTA/releases/download/patches/8aeae45c_462189fa284e.plz",
-      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/847342592",
-      "patch_sha256": "b665c14a25a85eff707bba55c8171e331708c1d14ebd7ee05e632a4bd199b5a6",
-      "patch_size": 1828592,
+      "sha256": "540b81f45a342f79973ca520f991eb9f7594b1e0bd1935dfe3521d46356bc917",
+      "patch_url": "https://github.com/Skew-0x/PulseGTA/releases/download/patches/8aeae45c_540b81f45a34.plz",
+      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/847668103",
+      "patch_sha256": "2ae1f4ff275298c65ca6703452c92b7752bd7e23e817bdd2c21d72da20589be4",
+      "patch_size": 1828558,
       "gs": 5381071706,
       "ge": 5391607421,
       "fo": 7973730
