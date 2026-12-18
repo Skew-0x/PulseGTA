@@ -1,10 +1,10 @@
 {
-  "version": "1.1.27",
+  "version": "1.1.28",
   "format": "GTAX3",
   "algorithm": "XPRESS4K",
-  "entries": 1300,
-  "files": 1212,
-  "total_raw_bytes": 11482347276,
+  "entries": 1301,
+  "files": 1213,
+  "total_raw_bytes": 11486120662,
   "total_payload_bytes": 11223988675,
   "total_packed_bytes": 5493180248,
   "base_url": "https://github.com/Skew-0x/PulseGTA/releases/download/v1.0.0/",
@@ -7074,6 +7074,15 @@
       "fo": 3247523
     },
     {
+      "path": "mta/cgui/images/pulse_background.png",
+      "size": 3316170,
+      "sha256": "830fce0f5dff52f4f00d341e70dd7b3cb524ed0807bbef9d56517528a3f7eba1",
+      "patch_url": "https://github.com/Skew-0x/PulseGTA/releases/download/patches/cc793342_830fce0f5dff.plz",
+      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/899254191",
+      "patch_sha256": "95bde194681d946334b2ed609128005d8aadf50e84337d3a4e1b4d9f9db55710",
+      "patch_size": 3316226
+    },
+    {
       "path": "mta/cgui/images/question.png",
       "size": 2221,
       "sha256": "316e598aa04587c709622d42d99f4b31c5064ff1b93a3e928dda5985268d205a",
@@ -8275,12 +8284,12 @@
     },
     {
       "path": "mta/core.dll",
-      "size": 3216896,
-      "sha256": "a21bd96e4f4431e0ba8b51fd9fa11eb50b415e4e615bd0a14770fe1d959889c9",
-      "patch_url": "https://github.com/Skew-0x/PulseGTA/releases/download/patches/8aeae45c_a21bd96e4f44.plz",
-      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/880413590",
-      "patch_sha256": "8effab6ebabfd2568c43115080b61a0c36888c2ba2a5bf902e948beb431f2eec",
-      "patch_size": 1830641
+      "size": 3674112,
+      "sha256": "17cbcbf6baa33c566b57d9b4e42c67772b3d62fa671c66e4672db8af8b0f66db",
+      "patch_url": "https://github.com/Skew-0x/PulseGTA/releases/download/patches/8aeae45c_17cbcbf6baa3.plz",
+      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/899252972",
+      "patch_sha256": "0511c7dd0608fd7f89e4711500218c2fcd106e51e7b01ffc3cca8fc7d26a22be",
+      "patch_size": 2136038
     },
     {
       "path": "mta/d3dcompiler_43.dll",
