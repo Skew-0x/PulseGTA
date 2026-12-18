@@ -1,10 +1,10 @@
 {
-  "version": "1.1.29",
+  "version": "1.1.30",
   "format": "GTAX3",
   "algorithm": "XPRESS4K",
   "entries": 1301,
   "files": 1211,
-  "total_raw_bytes": 11485847742,
+  "total_raw_bytes": 11485854910,
   "total_payload_bytes": 11223988675,
   "total_packed_bytes": 5493180248,
   "base_url": "https://github.com/Skew-0x/PulseGTA/releases/download/v1.0.0/",
@@ -8260,12 +8260,12 @@
     },
     {
       "path": "mta/core.dll",
-      "size": 3674112,
-      "sha256": "9317e4fc407b32caa8dc63f8e476e932632c75b3808513d3c7a1bfdf1b9a49fb",
-      "patch_url": "https://github.com/Skew-0x/PulseGTA/releases/download/patches/8aeae45c_9317e4fc407b.plz",
-      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/899285121",
-      "patch_sha256": "58f0d8508baf7a8840426013ff1f3269148c0eaa1f2e1825a3c11ce48663eeae",
-      "patch_size": 2136157
+      "size": 3681280,
+      "sha256": "3e4dbd7f79e971a7c53ddf5251b572dd739e039188139f69f1953a2d86a5869e",
+      "patch_url": "https://github.com/Skew-0x/PulseGTA/releases/download/patches/8aeae45c_3e4dbd7f79e9.plz",
+      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/899349705",
+      "patch_sha256": "f29313a4d4a4295829b05475df6c42d539f016b11f1a58a507242635c88aecec",
+      "patch_size": 2140146
     },
     {
       "path": "mta/d3dcompiler_43.dll",
@@ -14169,10 +14169,10 @@
       "path": "mta/xinput1_3.dll",
       "size": 46512,
       "sha256": "de7e089f999bc8f6d4fe44f3f79512dc5173cad90f2deff3b6c5c52b31a77b66",
-      "patch_url": "",
-      "patch_asset_url": "",
-      "patch_sha256": "",
-      "patch_size": 0
+      "patch_url": "https://github.com/Skew-0x/PulseGTA/releases/download/patches/0b9480d1_de7e089f999b.plz",
+      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/899333014",
+      "patch_sha256": "d7b148838092f3d4b61ac5e8355d964130b11f0528949b5121da899aca2dad02",
+      "patch_size": 27469
     },
     {
       "path": "mta/xinput1_3_mta.dll",
@@ -14496,5 +14496,5 @@
       "fo": 27497
     }
   ],
-  "launcher_ver": "1.0.9"
+  "launcher_ver": "1.0.10"
 }
