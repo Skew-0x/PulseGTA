@@ -1,13 +1,6 @@
 {
   "news": [
     {
-      "id": "march-pulsemta",
-      "date": "08.03",
-      "badge": "PulseMTA",
-      "title": "8 марта",
-      "image": "march-pulsemta.png"
-    },
-    {
       "id": "launch-1",
       "date": "26.11",
       "badge": "НОВОСТИ",
