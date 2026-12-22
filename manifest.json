@@ -1,10 +1,10 @@
 {
-  "version": "1.1.37",
+  "version": "1.1.38",
   "format": "GTAX3",
   "algorithm": "XPRESS4K",
   "entries": 1301,
   "files": 1211,
-  "total_raw_bytes": 11485593790,
+  "total_raw_bytes": 11485594302,
   "total_payload_bytes": 11223988675,
   "total_packed_bytes": 5493180248,
   "base_url": "https://github.com/Skew-0x/PulseGTA/releases/download/v1.0.0/",
@@ -3997,12 +3997,12 @@
     },
     {
       "path": "mods/deathmatch/client.dll",
-      "size": 4969984,
-      "sha256": "70373c81760f8f9105dd5bd2c03a71153f4a5a7960820ad4a7f931bff9f4a50e",
-      "patch_url": "https://github.com/Skew-0x/PulseGTA/releases/download/patches/51f2ce0e_70373c81760f.plz",
-      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/912139507",
-      "patch_sha256": "f9013ae2291c025063fbe59e319a1bc45e29a2aea43dec9ec5c9d9252b5d1f53",
-      "patch_size": 2720071
+      "size": 4970496,
+      "sha256": "0d926d41ba787e0df9fec5e890dd4894f0a32fb3e807c5033a33df81309234d9",
+      "patch_url": "https://github.com/Skew-0x/PulseGTA/releases/download/patches/51f2ce0e_0d926d41ba78.plz",
+      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/922332882",
+      "patch_sha256": "9181aba61684bee414a87b219f5242485b75fb2e46b9339c62369022a17aaad2",
+      "patch_size": 2719683
     },
     {
       "path": "mods/deathmatch/pcre2.dll",
