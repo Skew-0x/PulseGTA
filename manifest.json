@@ -1,5 +1,5 @@
 {
-  "version": "1.1.38",
+  "version": "1.1.39",
   "format": "GTAX3",
   "algorithm": "XPRESS4K",
   "entries": 1301,
@@ -8318,11 +8318,11 @@
     {
       "path": "mta/game_sa.dll",
       "size": 1206272,
-      "sha256": "5740466f39749b006aa1ecf3d230c5e7efac6048f23c530b6410fb56a576f11e",
-      "patch_url": "https://github.com/Skew-0x/PulseGTA/releases/download/patches/6cfc8784_5740466f3974.plz",
-      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/880414209",
-      "patch_sha256": "3c8785d3041c1c18b27c97d4910bd2d266b7070c42cc72b8920b7e3ee974af2f",
-      "patch_size": 687594
+      "sha256": "3b71e62c06ed7f7a3f061d9cee58f564d3f58d51016f00e49b523784f4cb9daa",
+      "patch_url": "https://github.com/Skew-0x/PulseGTA/releases/download/patches/6cfc8784_3b71e62c06ed.plz",
+      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/922387560",
+      "patch_sha256": "f2dbd09e54cb6e2b1fb1a43bdc49c9a2371571298deece7ae9574d862fce6c32",
+      "patch_size": 687784
     },
     {
       "path": "mta/icudtl.dat",
