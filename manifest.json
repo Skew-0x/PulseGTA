@@ -1,10 +1,10 @@
 {
-  "version": "1.1.44",
+  "version": "1.1.45",
   "format": "GTAX3",
   "algorithm": "XPRESS4K",
   "entries": 1301,
   "files": 1211,
-  "total_raw_bytes": 11485821630,
+  "total_raw_bytes": 11498054428,
   "total_payload_bytes": 11223988675,
   "total_packed_bytes": 5493180248,
   "base_url": "https://github.com/Skew-0x/PulseGTA/releases/download/v1.0.0/",
@@ -2434,12 +2434,12 @@
     },
     {
       "path": "GTA/data/generic.ide",
-      "size": 315725,
-      "sha256": "4933567f094b9442d009792a703c5e2302087ae511203d60711159272d246e39",
-      "patch_url": "https://github.com/Skew-0x/PulseGTA/releases/download/patches/f88434c4_4933567f094b.plz",
-      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/856615013",
-      "patch_sha256": "7198f452bc6bddf6bab2d34ecc0d00cb1021d5927d469471c4986886d5fee2c5",
-      "patch_size": 99389
+      "size": 315819,
+      "sha256": "2c3abbf164e23cf94d897ca19b57ab8537963b5dfffeab7dd490c8551c6e52ac",
+      "patch_url": "https://github.com/Skew-0x/PulseGTA/releases/download/patches/f88434c4_2c3abbf164e2.plz",
+      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/933155379",
+      "patch_sha256": "1154cffcf1bd42de9b955253c39c1a8553eaa6ac9d43749973633f33ac7ae6c4",
+      "patch_size": 99417
     },
     {
       "path": "GTA/data/generic.ipl",
@@ -3847,12 +3847,12 @@
     },
     {
       "path": "GTA/models/pulse_acs.img",
-      "size": 19236864,
-      "sha256": "68b8b746b1691f53c4de0055ab46b7b854a5b2882a3f78f476aaf95a926c5192",
-      "patch_url": "https://github.com/Skew-0x/PulseGTA/releases/download/patches/a8ce4c7b_68b8b746b169.plz",
-      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/856615124",
-      "patch_sha256": "daa02eaf693900884b36664953617204180ca471cd17acc80828f3f536e2d359",
-      "patch_size": 11334231
+      "size": 31469568,
+      "sha256": "1e14b473b27428899a7ad74dd6ffa2f72ffb8420434ae90ca05003760ac86591",
+      "patch_url": "https://github.com/Skew-0x/PulseGTA/releases/download/patches/a8ce4c7b_1e14b473b274.plz",
+      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/933155376",
+      "patch_sha256": "66c1bddaeaa9f58e3465d16d9c00213d0ceac318638806af87b88d0ea57d0523",
+      "patch_size": 18760584
     },
     {
       "path": "GTA/models/txd/LOADSCS.txd",
