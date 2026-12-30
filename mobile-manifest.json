@@ -1,12 +1,12 @@
 {
   "launcher": {
-    "versionCode": 3,
-    "versionName": "1.0.14",
-    "minRequiredVersionCode": 3,
-    "apkUrl": "https://github.com/Skew-0x/PulseGTA/releases/download/mobile-v1.0.14/PulseMTA-Mobile.apk",
-    "apkSha256": "b45a36c2b0fc45042720c27de7f87ccaed304ed4867d61f2b9e7c158458f08c8",
-    "apkSize": 20387495,
-    "changelog": "Обновление лаунчера и файлов игры"
+    "versionCode": 4,
+    "versionName": "1.0.15",
+    "minRequiredVersionCode": 4,
+    "apkUrl": "https://github.com/Skew-0x/PulseGTA/releases/download/mobile-v1.0.15/PulseMTA-Mobile.apk",
+    "apkSha256": "f8685703fb8476403b5484825050d450b60857da5742e6f48005acb87ced9985",
+    "apkSize": 20143299,
+    "changelog": "Генерация ника Pulse_ и автообновление"
   },
   "assets": {
     "version": "1.0.14",
