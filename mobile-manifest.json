@@ -4,8 +4,8 @@
     "versionName": "1.0.14",
     "minRequiredVersionCode": 3,
     "apkUrl": "https://github.com/Skew-0x/PulseGTA/releases/download/mobile-v1.0.14/PulseMTA-Mobile.apk",
-    "apkSha256": "4b96229848e1867a95f00cb1433c9d62221ee8cce814458dc535086eb17bfbe2",
-    "apkSize": 20254803,
+    "apkSha256": "6f4c421fcf85e7097996a3bb275944ad91129364fe34b1446ed608d5c525279f",
+    "apkSize": 20387495,
     "changelog": "Обновление лаунчера и файлов игры"
   },
   "assets": {
