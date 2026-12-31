@@ -1,10 +1,10 @@
 {
-  "version": "1.1.53",
+  "version": "1.1.54",
   "format": "GTAX3",
   "algorithm": "XPRESS4K",
   "entries": 1735,
   "files": 1211,
-  "total_raw_bytes": 11497945884,
+  "total_raw_bytes": 11497946908,
   "total_payload_bytes": 11223988675,
   "total_packed_bytes": 5493180248,
   "base_url": "https://github.com/Skew-0x/PulseGTA/releases/download/v1.0.0/",
@@ -3007,7 +3007,7 @@
       "size": 678400,
       "sha256": "0d1efa3a147012a37e96c2b154880c9d0fcfa0de3dd0cbfd74b0d5ffe7f95b2d",
       "patch_url": "https://github.com/Skew-0x/PulseGTA/releases/download/patches/b66089d0_0d1efa3a1470.plz",
-      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/975816946",
+      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/975894578",
       "patch_sha256": "cb7e6f0d1b2659464c2c0d591ddae447080ba693829cd0bad711089c4e4962ed",
       "patch_size": 419095
     },
@@ -3016,7 +3016,7 @@
       "size": 4971520,
       "sha256": "e295a01668428d37b48b2a0dba136593d3b40e8b4038e4b1da6902154f971475",
       "patch_url": "https://github.com/Skew-0x/PulseGTA/releases/download/patches/51f2ce0e_e295a0166842.plz",
-      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/975817338",
+      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/975894882",
       "patch_sha256": "0440340a4ff0cd01298e605cc1861b714e603c3edfb038a816ab5b01a6eb74d8",
       "patch_size": 2720170
     },
@@ -3025,7 +3025,7 @@
       "size": 440832,
       "sha256": "2c5474403122c7de76241c2dd90152f5e4ddda8be8bbbdd542904e70868bab2b",
       "patch_url": "https://github.com/Skew-0x/PulseGTA/releases/download/patches/e2b2bfa2_2c5474403122.plz",
-      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/975817973",
+      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/975895250",
       "patch_sha256": "fe70ec10a5b05fe911287562230cd1c01f51a5cbcca3d73ff05f19005f243ca2",
       "patch_size": 224355
     },
@@ -3178,7 +3178,7 @@
       "size": 91136,
       "sha256": "64ea06e00fc5e14c869d92d35e372f37a457d5c5ab9f3589c287964a3fc52869",
       "patch_url": "https://github.com/Skew-0x/PulseGTA/releases/download/patches/778095a5_64ea06e00fc5.plz",
-      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/975822671",
+      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/975899582",
       "patch_sha256": "ce13bce143ef9a10892238bc5c0b0fd052965c17d9bccd7f5987497ef74802ef",
       "patch_size": 59899
     },
@@ -3187,7 +3187,7 @@
       "size": 857600,
       "sha256": "0ef837748a8d5abd09df9321bbef85a977fca574c06fa6209ffdc3977df319a9",
       "patch_url": "https://github.com/Skew-0x/PulseGTA/releases/download/patches/1762db04_0ef837748a8d.plz",
-      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/975822966",
+      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/975899811",
       "patch_sha256": "306d256c986e1dcdfe9ce8ca75a453dbfe1778677adbca1886f33cef98e2ea92",
       "patch_size": 397374
     },
@@ -5176,7 +5176,7 @@
       "size": 1082368,
       "sha256": "8f789c57e90d96e819480f328758129e1d91c196ee7ebd336b496ad3b3795239",
       "patch_url": "https://github.com/Skew-0x/PulseGTA/releases/download/patches/78947875_8f789c57e90d.plz",
-      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/975818355",
+      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/975895554",
       "patch_sha256": "ebe4916c1fabce74d57262e0a8e72dd9484f17363b42f399ba5c83bff24b69ad",
       "patch_size": 520813
     },
@@ -5185,7 +5185,7 @@
       "size": 2276864,
       "sha256": "77d54a0aeefa7eda8ff59e9962fb08ecdc6587bf803e9b63aea126f912b57d5b",
       "patch_url": "https://github.com/Skew-0x/PulseGTA/releases/download/patches/6e676247_77d54a0aeefa.plz",
-      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/975818768",
+      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/975895850",
       "patch_sha256": "6d2299f4f99dfddf252404f515f73c7aac2089e11ab81d36d8bc47bbfd6e8d44",
       "patch_size": 1237248
     },
@@ -5320,7 +5320,7 @@
       "size": 3316170,
       "sha256": "830fce0f5dff52f4f00d341e70dd7b3cb524ed0807bbef9d56517528a3f7eba1",
       "patch_url": "https://github.com/Skew-0x/PulseGTA/releases/download/patches/cc793342_830fce0f5dff.plz",
-      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/975823314",
+      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/975900066",
       "patch_sha256": "95bde194681d946334b2ed609128005d8aadf50e84337d3a4e1b4d9f9db55710",
       "patch_size": 3316226
     },
@@ -6226,12 +6226,12 @@
     },
     {
       "path": "mta/core.dll",
-      "size": 3683328,
-      "sha256": "fd05b889b153ffab5c8b97015873735cfe544c052bd45c9fba631b6a7de06aa9",
-      "patch_url": "https://github.com/Skew-0x/PulseGTA/releases/download/patches/8aeae45c_fd05b889b153.plz",
-      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/975819335",
-      "patch_sha256": "9c87c2f362366ac3ad3a0cca5b0fdf8db35cbda0656014efffce56a88e1a621d",
-      "patch_size": 2141079
+      "size": 3684352,
+      "sha256": "17796507ea605119d2dad4fd8dd8c681afa13a4c6ed26307089407cbbbf0fc8c",
+      "patch_url": "https://github.com/Skew-0x/PulseGTA/releases/download/patches/8aeae45c_17796507ea60.plz",
+      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/975896113",
+      "patch_sha256": "0ac1cff1b2376d4d3f0a54b7875ac5a2ed712d564a08527a4ccc60469cc13223",
+      "patch_size": 2141130
     },
     {
       "path": "mta/d3dcompiler_43.dll",
@@ -6272,11 +6272,11 @@
     {
       "path": "mta/game_sa.dll",
       "size": 1206272,
-      "sha256": "5740466f39749b006aa1ecf3d230c5e7efac6048f23c530b6410fb56a576f11e",
-      "patch_url": "https://github.com/Skew-0x/PulseGTA/releases/download/patches/6cfc8784_5740466f3974.plz",
-      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/975819778",
-      "patch_sha256": "3c8785d3041c1c18b27c97d4910bd2d266b7070c42cc72b8920b7e3ee974af2f",
-      "patch_size": 687594
+      "sha256": "b5bd7e6aae26595108b86914982a3b90fd7a5977af1f45f2dd20b05a7739d1df",
+      "patch_url": "https://github.com/Skew-0x/PulseGTA/releases/download/patches/6cfc8784_b5bd7e6aae26.plz",
+      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/975896655",
+      "patch_sha256": "fcd1035245abd0f7fe5bcc86eb593fe9ba09b0bd00489090c5ed94a52a59b74e",
+      "patch_size": 687784
     },
     {
       "path": "mta/icudtl.dat",
@@ -6319,7 +6319,7 @@
       "size": 2948096,
       "sha256": "a94c608c98e78d0f1e5f21bc10f1a7beef7cfa673a53061f96ba5a28aa22b4c0",
       "patch_url": "https://github.com/Skew-0x/PulseGTA/releases/download/patches/cd360f4b_a94c608c98e7.plz",
-      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/975820093",
+      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/975896917",
       "patch_sha256": "515f0af993d981f72aae30208a545d694dbe58ce25666524fc06f7f97ab9493f",
       "patch_size": 1264612
     },
@@ -9595,7 +9595,7 @@
       "size": 126431,
       "sha256": "1b12aabf6c38a2314343f9e7accde6c8eaa0f9ccb6aa5341f3958f3b99b3b208",
       "patch_url": "https://github.com/Skew-0x/PulseGTA/releases/download/patches/8b49dec8_1b12aabf6c38.plz",
-      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/975823757",
+      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/975900437",
       "patch_sha256": "ff413f7f0b9b8148e908937e8b410f3df21b0a9e8a6a20eb61e84cad4cacbe44",
       "patch_size": 47894
     },
@@ -10585,7 +10585,7 @@
       "size": 262656,
       "sha256": "cdb7ee2744a100dc8a7a57b719bed6f6a23cd648e3c40b6cc2554610d41e7eea",
       "patch_url": "https://github.com/Skew-0x/PulseGTA/releases/download/patches/2aacdf31_cdb7ee2744a1.plz",
-      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/975820499",
+      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/975897155",
       "patch_sha256": "ed279c2488b59c9268a7cdcefe07438dfc4fa173bb45c7000b03e9bdc54c2c43",
       "patch_size": 167116
     },
@@ -10594,7 +10594,7 @@
       "size": 548864,
       "sha256": "b1a4689cdd2cff47668b89f488faf34b67a5b9b1c91850d89780e52d51702241",
       "patch_url": "https://github.com/Skew-0x/PulseGTA/releases/download/patches/edc15aeb_b1a4689cdd2c.plz",
-      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/975820913",
+      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/975897548",
       "patch_sha256": "ee590182113628ee2ed37389daf2a9fc3cf4256db22f6014e73fd0d992c2fe59",
       "patch_size": 344204
     },
@@ -10603,7 +10603,7 @@
       "size": 11251712,
       "sha256": "2293be35251c6b78505a31a7359d03ef723984e88295a09fbd0dd305bd891e8f",
       "patch_url": "https://github.com/Skew-0x/PulseGTA/releases/download/patches/e813f8f3_2293be35251c.plz",
-      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/975821393",
+      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/975897817",
       "patch_sha256": "5cee8c2cac7c64d63b164bc34acd3f48a2d5e3892b8c0f349a67add2e6d9e6b7",
       "patch_size": 11251768
     },
@@ -10612,7 +10612,7 @@
       "size": 123392,
       "sha256": "fdc4066af693bb6f4f6b4e6eba4a575206635cc09285993db199ebaca20ad65e",
       "patch_url": "https://github.com/Skew-0x/PulseGTA/releases/download/patches/4ede50a6_fdc4066af693.plz",
-      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/975821976",
+      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/975899057",
       "patch_sha256": "bef30e7d66c5013fd805a732e9907cfef9638199d4b16cd533cc0cd68a7ac3c1",
       "patch_size": 80150
     },
@@ -10702,7 +10702,7 @@
       "size": 269824,
       "sha256": "c26bb56c053515b7055a6ac227e4d43ae1115d4f8c5f288b3940ec126944df3e",
       "patch_url": "https://github.com/Skew-0x/PulseGTA/releases/download/patches/b504b9d4_c26bb56c0535.plz",
-      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/975822335",
+      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/975899339",
       "patch_sha256": "65f4b1e528ebb74ad596158613ec9ac1e03ddd9a91f1f892698a3fc78435426a",
       "patch_size": 169522
     },
