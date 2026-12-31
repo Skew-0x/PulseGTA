@@ -1,10 +1,10 @@
 {
-  "version": "1.1.54",
+  "version": "1.1.55",
   "format": "GTAX3",
   "algorithm": "XPRESS4K",
   "entries": 1735,
   "files": 1211,
-  "total_raw_bytes": 11497946908,
+  "total_raw_bytes": 11513870555,
   "total_payload_bytes": 11223988675,
   "total_packed_bytes": 5493180248,
   "base_url": "https://github.com/Skew-0x/PulseGTA/releases/download/v1.0.0/",
@@ -2302,12 +2302,12 @@
     },
     {
       "path": "GTA/data/peds.ide",
-      "size": 33488,
-      "sha256": "f04c3baa2981a119173741756d1447f64e41ed482831cc0cac865ac6bac96f0f",
-      "patch_url": "",
-      "patch_asset_url": "",
-      "patch_sha256": "",
-      "patch_size": 0
+      "size": 33935,
+      "sha256": "ab7cf7ed92c9909a90a937444973372f8be8f768ee79333ac99bda0820ee84a1",
+      "patch_url": "https://github.com/Skew-0x/PulseGTA/releases/download/patches/109e63ac_ab7cf7ed92c9.plz",
+      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/976923493",
+      "patch_sha256": "586801362cf6491bff89cfc2e39ea67204402c6d3f8802ba88c663a76d08bec2",
+      "patch_size": 10383
     },
     {
       "path": "GTA/data/pedstats.dat",
@@ -2896,12 +2896,12 @@
     },
     {
       "path": "GTA/models/pulse_acs.img",
-      "size": 31469568,
-      "sha256": "1e14b473b27428899a7ad74dd6ffa2f72ffb8420434ae90ca05003760ac86591",
-      "patch_url": "https://github.com/Skew-0x/PulseGTA/releases/download/patches/a8ce4c7b_1e14b473b274.plz",
-      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/933155376",
-      "patch_sha256": "66c1bddaeaa9f58e3465d16d9c00213d0ceac318638806af87b88d0ea57d0523",
-      "patch_size": 18760584
+      "size": 47392768,
+      "sha256": "95e89709cad9f5ffb28c8651235154719bd7e123638e62f2b08cf9f12dbcbc4d",
+      "patch_url": "https://github.com/Skew-0x/PulseGTA/releases/download/patches/a8ce4c7b_95e89709cad9.plz",
+      "patch_asset_url": "https://api.github.com/repos/Skew-0x/PulseGTA/releases/assets/976923845",
+      "patch_sha256": "f4bef34f278d5f2fbcda5c6e2a534dce7c44c25511fe1c9fa926fb22451dc3c0",
+      "patch_size": 30444993
     },
     {
       "path": "GTA/models/txd/LOADSCS.txd",
